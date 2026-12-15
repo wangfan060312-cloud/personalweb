@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "www.fan-wang.top" }], "destination": "https://fan-wang.top/:path*", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/", "has": [{ "type": "host", "value": "work.fan-wang.top" }], "destination": "/work.html" },
+    { "source": "/", "has": [{ "type": "host", "value": "photos.fan-wang.top" }], "destination": "/photos.html" },
+    { "source": "/", "destination": "/about.html" }
+  ]
+}
