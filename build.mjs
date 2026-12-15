@@ -54,7 +54,7 @@ const about = `
 <section class="home-hero">
   <div class="home-copy">
     <p class="overline">FAN WANG</p>
-    <h1>你好，我是王帆<span>。</span></h1>
+    <h1>你好，<br>我是王帆<span>。</span></h1>
     <p class="lead">我在江苏海洋大学学习，做过 WebGIS 和空间数据相关的课程项目，也用摄影记录生活。</p>
     <div class="actions">
       ${sectionLink('work', '查看课程作业 <span aria-hidden="true">↗</span>', 'button')}
